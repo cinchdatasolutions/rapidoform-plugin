@@ -1,0 +1,22 @@
+{
+  "name": "rapidoform",
+  "version": "1.0.0",
+  "description": "Official RapidoForm plugin: 49-tool remote MCP server (OAuth 2.1) + 6 Agent Skills for building forms & surveys, analyzing responses & NPS, managing CRM contacts, creating themes, automating workflows, and embedding forms.",
+  "author": {
+    "name": "RapidoForm (Cinch Data Solutions)",
+    "url": "https://www.rapidoform.com"
+  },
+  "homepage": "https://www.rapidoform.com/mcp",
+  "repository": "https://github.com/cinchdatasolutions/rapidoform-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rapidoform",
+    "forms",
+    "surveys",
+    "quizzes",
+    "mcp",
+    "crm",
+    "automations",
+    "analytics"
+  ]
+}

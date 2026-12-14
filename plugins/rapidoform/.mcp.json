@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rapidoform": {
+      "type": "http",
+      "url": "https://www.rapidoform.com/be/mcp"
+    }
+  }
+}

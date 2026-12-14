@@ -1,0 +1,38 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rapidoform",
+  "description": "Official RapidoForm AI plugin marketplace — 49-tool remote MCP server and Agent Skills for building forms, analyzing responses, managing CRM contacts, designing themes, automating workflows, and embedding forms.",
+  "owner": {
+    "name": "Cinch Data Solutions",
+    "email": "support@rapidoform.com",
+    "url": "https://www.rapidoform.com"
+  },
+  "plugins": [
+    {
+      "name": "rapidoform",
+      "description": "Build conversational forms, surveys, and quizzes, analyze responses & NPS, manage contacts, design custom themes, automate email/Slack/webhook workflows, and embed RapidoForm forms from your AI assistant.",
+      "version": "1.0.0",
+      "author": {
+        "name": "RapidoForm (Cinch Data Solutions)",
+        "url": "https://www.rapidoform.com"
+      },
+      "category": "productivity",
+      "keywords": [
+        "rapidoform",
+        "forms",
+        "surveys",
+        "quizzes",
+        "form-builder",
+        "mcp",
+        "crm",
+        "automations",
+        "nps",
+        "typeform-alternative"
+      ],
+      "homepage": "https://www.rapidoform.com/mcp",
+      "repository": "https://github.com/cinchdatasolutions/rapidoform-plugin",
+      "license": "MIT",
+      "source": "./plugins/rapidoform"
+    }
+  ]
+}

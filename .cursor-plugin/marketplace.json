@@ -1,0 +1,19 @@
+{
+  "name": "rapidoform",
+  "owner": {
+    "name": "Cinch Data Solutions",
+    "url": "https://www.rapidoform.com"
+  },
+  "metadata": {
+    "description": "Official RapidoForm AI plugin and Agent Skills for Cursor",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "rapidoform",
+      "source": "plugins/rapidoform",
+      "description": "Connect to RapidoForm via remote MCP (49 tools, OAuth 2.1) and use Agent Skills to build forms, analyze responses, manage contacts, automate workflows, style themes, and embed forms.",
+      "version": "1.0.0"
+    }
+  ]
+}

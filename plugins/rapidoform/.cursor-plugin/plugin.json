@@ -1,0 +1,21 @@
+{
+  "name": "rapidoform",
+  "displayName": "RapidoForm",
+  "version": "1.0.0",
+  "description": "Official RapidoForm plugin for Cursor: remote MCP server (49 tools) and 6 Agent Skills for forms, response analytics, contacts, themes, automations, and website embeds.",
+  "author": {
+    "name": "RapidoForm (Cinch Data Solutions)",
+    "url": "https://www.rapidoform.com"
+  },
+  "homepage": "https://www.rapidoform.com/mcp",
+  "repository": "https://github.com/cinchdatasolutions/rapidoform-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "rapidoform",
+    "forms",
+    "surveys",
+    "mcp",
+    "automations"
+  ]
+}

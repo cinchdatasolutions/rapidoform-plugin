@@ -1,0 +1,18 @@
+{
+  "name": "rapidoform",
+  "displayName": "RapidoForm",
+  "version": "1.0.0",
+  "description": "Build and publish RapidoForm forms, surveys, and quizzes, run bounded response analytics and NPS insights, manage contacts, customize themes, automate workflows, and embed forms via RapidoForm's 49-tool remote MCP server.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Create a customer feedback form draft with an NPS question and open feedback",
+    "Analyze completion statistics, NPS, and top ranked answers on my latest form",
+    "Draft a post-submission automation with a thank-you email and Slack notification"
+  ],
+  "author": {
+    "name": "Cinch Data Solutions",
+    "url": "https://www.rapidoform.com"
+  },
+  "homepage": "https://www.rapidoform.com/mcp",
+  "repository": "https://github.com/cinchdatasolutions/rapidoform-plugin"
+}

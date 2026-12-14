@@ -1,0 +1,56 @@
+{
+  "name": "rapidoform",
+  "version": "1.0.0",
+  "description": "Create and publish RapidoForm forms, surveys, and quizzes, analyze response insights and NPS, manage contacts and lists, customize brand themes, build email/Slack/webhook automations, and embed forms — powered by RapidoForm's 49-tool remote MCP server.",
+  "author": {
+    "name": "RapidoForm (Cinch Data Solutions)",
+    "email": "support@rapidoform.com",
+    "url": "https://www.rapidoform.com/"
+  },
+  "homepage": "https://www.rapidoform.com/mcp",
+  "repository": "https://github.com/cinchdatasolutions/rapidoform-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rapidoform",
+    "forms",
+    "form-builder",
+    "surveys",
+    "quizzes",
+    "polls",
+    "nps",
+    "lead-generation",
+    "contacts",
+    "automations",
+    "mcp",
+    "typeform-alternative",
+    "jotform-alternative"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "RapidoForm",
+    "shortDescription": "Build forms, analyze responses, manage contacts, and automate workflows",
+    "longDescription": "Connect your AI assistant directly to RapidoForm via OAuth 2.1 and 49 remote MCP tools. Draft and edit forms safely with isolated assistant revisions, run bounded server-side response analytics (NPS, averages, rankings, time series), sync contacts and custom properties, design brand themes, and build email, Slack, webhook, and delay automations.",
+    "developerName": "Cinch Data Solutions",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.rapidoform.com/",
+    "privacyPolicyURL": "https://www.rapidoform.com/privacy",
+    "termsOfServiceURL": "https://www.rapidoform.com/termsandconditions",
+    "supportURL": "https://www.rapidoform.com/help",
+    "defaultPrompt": [
+      "Create a customer feedback survey draft with an NPS rating, what worked well, and one improvement area",
+      "Summarize completion rates, NPS score, and top feedback themes from my latest form",
+      "Build a post-submission automation draft that notifies Slack and sends a thank-you email"
+    ],
+    "brandColor": "#028489",
+    "brandColorDark": "#14B8A6",
+    "composerIcon": "./assets/composer-icon.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}
