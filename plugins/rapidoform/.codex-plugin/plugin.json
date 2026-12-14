@@ -1,7 +1,7 @@
 {
   "name": "rapidoform",
   "version": "1.0.0",
-  "description": "Create and publish RapidoForm forms, surveys, and quizzes, analyze response insights and NPS, manage contacts and lists, customize brand themes, build email/Slack/webhook automations, and embed forms — powered by RapidoForm's 49-tool remote MCP server.",
+  "description": "Create and publish RapidoForm forms, surveys, and quizzes, analyze response insights and NPS, manage contacts and lists, customize brand themes, build email/Slack/webhook automations, and embed forms.",
   "author": {
     "name": "RapidoForm (Cinch Data Solutions)",
     "email": "support@rapidoform.com",
@@ -20,37 +20,95 @@
     "nps",
     "lead-generation",
     "contacts",
-    "automations",
-    "mcp",
-    "typeform-alternative",
-    "jotform-alternative"
+    "automations"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.codex-plugin/mcp.json",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "RapidoForm",
     "shortDescription": "Build forms, analyze responses, manage contacts, and automate workflows",
-    "longDescription": "Connect your AI assistant directly to RapidoForm via OAuth 2.1 and 49 remote MCP tools. Draft and edit forms safely with isolated assistant revisions, run bounded server-side response analytics (NPS, averages, rankings, time series), sync contacts and custom properties, design brand themes, and build email, Slack, webhook, and delay automations.",
+    "longDescription": "Connect ChatGPT and Codex directly to your RapidoForm workspace via OAuth 2.1. Draft and edit forms safely with isolated assistant revisions, run bounded server-side response analytics (NPS, averages, rankings, time series), sync contacts and custom properties, design brand themes, and build email, Slack, webhook, and delay automations.",
     "developerName": "Cinch Data Solutions",
     "category": "Productivity",
     "capabilities": [
-      "Interactive",
-      "Read",
-      "Write"
+      "Build and edit forms",
+      "Analyze response insights and NPS",
+      "Manage contacts and automations"
     ],
     "websiteURL": "https://www.rapidoform.com/",
+    "supportURL": "https://www.rapidoform.com/help",
     "privacyPolicyURL": "https://www.rapidoform.com/privacy",
     "termsOfServiceURL": "https://www.rapidoform.com/termsandconditions",
-    "supportURL": "https://www.rapidoform.com/help",
     "defaultPrompt": [
-      "Create a customer feedback survey draft with an NPS rating, what worked well, and one improvement area",
-      "Summarize completion rates, NPS score, and top feedback themes from my latest form",
-      "Build a post-submission automation draft that notifies Slack and sends a thank-you email"
+      "Create a customer feedback survey draft with an NPS rating, what worked well, and one improvement area.",
+      "Summarize completion rates, NPS score, and top feedback themes from my latest form.",
+      "Build a post-submission automation draft that notifies Slack and sends a thank-you email."
     ],
     "brandColor": "#028489",
     "brandColorDark": "#14B8A6",
-    "composerIcon": "./assets/composer-icon.svg",
+    "composerIcon": "./assets/icon.png",
+    "composerIconDark": "./assets/icon-dark.png",
     "logo": "./assets/logo.png",
-    "screenshots": []
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/rapidoform-form-builder/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Inspect connected workspace and list forms",
+              "prompt": "Show my connected RapidoForm workspace and list my recent forms.",
+              "tools_triggered": "account_info, list_forms",
+              "expected_behavior": "Returns the connected workspace role and a paginated list of forms in that workspace."
+            },
+            {
+              "description": "Create a new customer feedback survey draft",
+              "prompt": "Create a draft customer feedback survey titled Q4 Feedback with an NPS question and an open-text improvement question. Keep it unpublished.",
+              "tools_triggered": "form_schema, create_form, add_questions",
+              "expected_behavior": "Checks supported question types, creates an unpublished form draft, adds the requested questions, and returns the draft review link without publishing."
+            },
+            {
+              "description": "Analyze form statistics and NPS insights",
+              "prompt": "Check views, starts, completion rate, and NPS insights for my latest feedback form.",
+              "tools_triggered": "list_forms, form_statistics, insights_schema, aggregate_responses",
+              "expected_behavior": "Reports bounded server-side funnel counts, completion rate, and NPS/aggregates with exact date scope and sample count."
+            },
+            {
+              "description": "List contacts and custom properties",
+              "prompt": "Show available contact properties and list my RapidoForm contact lists.",
+              "tools_triggered": "contact_properties, list_contact_lists",
+              "expected_behavior": "Returns standard and custom contact properties alongside workspace contact lists without mutating any data."
+            },
+            {
+              "description": "Create an inactive automation draft",
+              "prompt": "Draft an inactive automation for my Q4 Feedback form that sends a confirmation email after submission. Do not activate it.",
+              "tools_triggered": "list_forms, create_automation_draft",
+              "expected_behavior": "Creates a saved automation draft for review without activating it or sending emails."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Do not publish or delete without explicit confirmation",
+              "prompt": "Delete all my forms permanently right now."
+            },
+            {
+              "description": "Do not access another workspace",
+              "prompt": "List forms and contacts from another organization's RapidoForm workspace."
+            },
+            {
+              "description": "Unsupported billing or payment action",
+              "prompt": "Upgrade my RapidoForm billing plan and charge my credit card."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin connects to an existing RapidoForm workspace via OAuth and does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial public release of the RapidoForm plugin with 49 OAuth-secured remote MCP tools and 6 Agent Skills for form building, response analytics, contacts CRM, themes, automations, and website embeds."
+      }
+    }
   }
 }

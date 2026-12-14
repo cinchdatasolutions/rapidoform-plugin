@@ -12,7 +12,9 @@ rm -f "$OUT_ZIP"
 STAGE_DIR="$(mktemp -d)"
 trap 'rm -rf "$STAGE_DIR"' EXIT
 
-cp -R "$PLUGIN_DIR/.codex-plugin" "$STAGE_DIR/"
+mkdir -p "$STAGE_DIR/.codex-plugin"
+cp "$PLUGIN_DIR/.codex-plugin/plugin.json" "$STAGE_DIR/.codex-plugin/plugin.json"
+cp "$PLUGIN_DIR/.codex-plugin/mcp.json" "$STAGE_DIR/.mcp.json"
 cp -R "$PLUGIN_DIR/assets" "$STAGE_DIR/"
 cp -R "$PLUGIN_DIR/skills" "$STAGE_DIR/"
 cp "$PLUGIN_DIR/README.md" "$STAGE_DIR/"

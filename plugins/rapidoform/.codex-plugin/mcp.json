@@ -1,9 +1,20 @@
 {
   "mcpServers": {
     "rapidoform": {
-      "type": "http",
       "url": "https://www.rapidoform.com/be/mcp",
-      "oauth_resource": "https://www.rapidoform.com/be/mcp"
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://www.rapidoform.com/be/mcp/oauth/authorize",
+            "tokenUrl": "https://www.rapidoform.com/be/mcp/oauth/token",
+            "registrationUrl": "https://www.rapidoform.com/be/mcp/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }
